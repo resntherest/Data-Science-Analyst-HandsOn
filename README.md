@@ -2,7 +2,7 @@
 # Data Science & Analytics — Hands-On Projects (Python)
 
 A curated collection of real-world data analytics projects solved using Python.
-This repository is designed to help learners practice essential data manipulation, cleaning, and analysis techniques using real-world datasets.
+This repository is designed to share and help learners practice essential data manipulation, cleaning, and analysis techniques using real-world datasets.
 This version includes the first five completed projects.
 
 ---
@@ -117,3 +117,4 @@ str.split()
 max(), min()
 
 sns.countplot()
+
